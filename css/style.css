@@ -112,7 +112,7 @@ a { color: inherit; text-decoration: none; }
 .cover.hide { opacity: 0; pointer-events: none; }
 .cover__bg {
   position: absolute; inset: 0;
-  background: url('../assets/img/poster.jpg') center/cover no-repeat;
+  background: url('https://cdn.jsdelivr.net/gh/Redpannnn/aset-memoraa@main/Maestro-Septi/12.jpg') center/cover no-repeat;
   filter: blur(6px) brightness(.5);
   transform: scale(1.06);
 }
@@ -275,7 +275,7 @@ a { color: inherit; text-decoration: none; }
 }
 .hero__bg {
   position: absolute; inset: 0;
-  background: url('../assets/img/hero.jpg') center/cover no-repeat;
+  background: url('https://cdn.jsdelivr.net/gh/Redpannnn/aset-memoraa@main/Maestro-Septi/13.jpg') center/cover no-repeat;
   animation: heroDrift 22s ease-in-out infinite alternate;
 }
 @keyframes heroDrift { from { transform: scale(1);} to { transform: scale(1.08);} }
