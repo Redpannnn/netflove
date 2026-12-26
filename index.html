@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pratama &amp; Betty — Undangan Pernikahan</title>
+  <meta name="description" content="Undangan pernikahan Pratama & Betty. Minggu, 14 Desember 2030 — Banjarmasin, Kalimantan Selatan.">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;500;600;700&family=Amiri&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
+  <noscript><link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;500;600;700&family=Amiri&display=swap" rel="stylesheet"></noscript>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="locked">
+
+  <!-- ============ COVER SCREEN ============ -->
+  <div id="cover" class="cover">
+    <div class="cover__bg"></div>
+    <div class="cover__shade"></div>
+
+    <div class="cover__top">
+      <svg class="nlogo nlogo--sm" viewBox="0 0 60 100" aria-hidden="true">
+        <polygon fill="#B1060F" points="0,0 17,0 17,100 0,100"/>
+        <polygon fill="#B1060F" points="43,0 60,0 60,100 43,100"/>
+        <polygon fill="#E50914" points="0,0 17,0 60,100 43,100"/>
+        <polygon fill="url(#ngrad)" points="0,0 17,0 60,100 43,100" opacity="0.45"/>
+        <defs>
+          <linearGradient id="ngrad" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0" stop-color="#000" stop-opacity="0.9"/>
+            <stop offset="0.55" stop-color="#000" stop-opacity="0"/>
+          </linearGradient>
+        </defs>
+      </svg>
+      <span class="wordmark wordmark--sm">UNDANGAN</span>
+    </div>
+
+    <div class="cover__center">
+      <p class="cover__eyebrow">Undangan Pernikahan</p>
+      <h1 class="cover__title">PRATAMA<span class="amp">&amp;</span>BETTY</h1>
+      <p class="cover__date">Minggu, 14 Desember 2030</p>
+
+      <div class="cover__guest">
+        <span>Kepada Yth. Bapak/Ibu/Saudara/i</span>
+        <strong id="guestName">Tamu Undangan</strong>
+      </div>
+
+      <button id="openBtn" class="btn-play" type="button">
+        <svg viewBox="0 0 24 24" class="ic" aria-hidden="true"><path d="M8 5v14l11-7z" fill="currentColor"/></svg>
+        BUKA UNDANGAN
+      </button>
+      <p class="cover__hint">Undangan ini berisi suara &amp; musik — nyalain volume ya.</p>
+    </div>
+  </div>
+
+  <!-- ============ NETFLIX-STYLE INTRO ============ -->
+  <div id="intro" class="intro" hidden>
+    <div class="intro__n" id="introN">
+      <svg class="nlogo nlogo--big" viewBox="0 0 60 100" aria-hidden="true">
+        <polygon class="ribbon ribbon--l" fill="#B1060F" points="0,0 17,0 17,100 0,100"/>
+        <polygon class="ribbon ribbon--r" fill="#B1060F" points="43,0 60,0 60,100 43,100"/>
+        <polygon class="ribbon ribbon--d" fill="#E50914" points="0,0 17,0 60,100 43,100"/>
+        <polygon class="ribbon ribbon--d2" fill="#000" points="0,0 17,0 60,100 43,100" opacity="0.5"/>
+        <defs>
+          <linearGradient id="ngrad2" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0" stop-color="#000" stop-opacity="0.95"/>
+            <stop offset="0.55" stop-color="#000" stop-opacity="0"/>
+          </linearGradient>
+        </defs>
+      </svg>
+    </div>
+    <div class="intro__title" id="introTitle">
+      <p class="intro__kicker">Sebuah Dokumenter</p>
+      <p class="intro__big">PRATAMA <span>&amp;</span> BETTY</p>
+      <p class="intro__sub">— Sebelum Hari H —</p>
+    </div>
+    <button id="skipIntro" class="skip-btn" type="button">SKIP INTRO</button>
+  </div>
+
+  <!-- ============ MAIN SITE ============ -->
+  <main id="site" class="site" hidden>
+
+    <!-- NAV -->
+    <header class="nav" id="topnav">
+      <a href="#beranda" class="wordmark wordmark--nav" data-scroll>UNDANGAN</a>
+      <nav class="nav__links">
+        <a href="#beranda" data-scroll>Beranda</a>
+        <a href="#mempelai" data-scroll>Mempelai</a>
+        <a href="#acara" data-scroll>Acara</a>
+        <a href="#cerita" data-scroll>Cerita</a>
+        <a href="#galeri" data-scroll>Galeri</a>
+        <a href="#rsvp" class="nav__cta" data-scroll>RSVP</a>
+      </nav>
+    </header>
+
+    <!-- HERO -->
+    <section id="beranda" class="hero">
+      <div class="hero__bg"></div>
+      <div class="hero__shade"></div>
+      <div class="hero__content">
+        <p class="hero__brand">
+          <svg class="nlogo nlogo--xs" viewBox="0 0 60 100" aria-hidden="true">
+            <polygon fill="#B1060F" points="0,0 17,0 17,100 0,100"/>
+            <polygon fill="#B1060F" points="43,0 60,0 60,100 43,100"/>
+            <polygon fill="#E50914" points="0,0 17,0 60,100 43,100"/>
+          </svg>
+          <span>UNDANGAN <b>ORIGINAL</b></span>
+        </p>
+        <h2 class="hero__title">SEBELUM HARI H</h2>
+        <p class="hero__series">Sebuah Dokumenter: Pratama &amp; Betty</p>
+        <div class="hero__meta">
+          <span class="match">98% Match</span>
+          <span>2030</span>
+          <span class="chip">SU</span>
+          <span>1 Hari Spesial</span>
+          <span class="chip">HD</span>
+        </div>
+        <p class="hero__synopsis">
+          Dua orang, satu kopi, dan sepuluh tahun ke depan yang gak akan pernah terpikirin di hari pertama mereka ketemu.
+          Ini bukan sekadar undangan — ini kisah lengkap yang bakal tayang minggu, 14 Desember 2030 di Banjarmasin.
+        </p>
+        <div class="hero__actions">
+          <button id="saveDateBtn" class="btn btn--white" type="button">
+            <svg viewBox="0 0 24 24" class="ic" aria-hidden="true"><path d="M8 5v14l11-7z" fill="currentColor"/></svg>
+            SIMPAN TANGGAL
+          </button>
+          <a href="#cerita" class="btn btn--ghost" data-scroll>
+            <svg viewBox="0 0 24 24" class="ic" aria-hidden="true"><circle cx="12" cy="12" r="10" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 16v-5m0-3.5v.01" stroke="currentColor" stroke-width="2" stroke-linecap="round" fill="none"/></svg>
+            CERITA KAMI
+          </a>
+        </div>
+        <p class="hero__rated"><span>SU</span><small>Semua Umur</small></p>
+      </div>
+    </section>
+
+    <!-- COUNTDOWN -->
+    <section class="countdown reveal">
+      <p class="countdown__label">SEGERA TAYANG DALAM</p>
+      <div class="countdown__grid" id="countdown">
+        <div class="cd"><b id="cdD">00</b><span>Hari</span></div>
+        <div class="cd"><b id="cdH">00</b><span>Jam</span></div>
+        <div class="cd"><b id="cdM">00</b><span>Menit</span></div>
+        <div class="cd"><b id="cdS">00</b><span>Detik</span></div>
+      </div>
+    </section>
+
+    <!-- VERSE -->
+    <section class="verse reveal">
+      <p class="verse__ar" lang="ar" dir="rtl">وَمِنْ اٰيٰتِهٖۤ اَنْ خَلَقَ لَكُمْ مِّنْ اَنْفُسِكُمْ اَزْوَاجًا لِّتَسْكُنُوْۤا اِلَيْهَا وَجَعَلَ بَيْنَكُمْ مَّوَدَّةً وَّرَحْمَةً ۗ اِنَّ فِيْ ذٰلِكَ لَاٰيٰتٍ لِّقَوْمٍ يَّتَفَكَّرُوْنَ</p>
+      <p class="verse__tr">
+        "Dan di antara tanda-tanda (kebesaran)-Nya ialah Dia menciptakan pasangan-pasangan untukmu dari jenismu sendiri,
+        agar kamu cenderung dan merasa tenteram kepadanya, dan Dia menjadikan di antaramu rasa kasih dan sayang.
+        Sungguh, pada yang demikian itu benar-benar terdapat tanda-tanda (kebesaran Allah) bagi kaum yang berpikir."
+      </p>
+      <p class="verse__ref">QS. Ar-Rum : 21</p>
+    </section>
+
+    <!-- CAST / MEMPELAI -->
+    <section id="mempelai" class="section cast reveal">
+      <h3 class="section__title"><span class="red">N</span> PEMERAN UTAMA</h3>
+      <div class="cast__row">
+        <figure class="cast__card">
+          <div class="cast__photo"><img src="assets/img/groom.jpg" alt="Pratama" loading="lazy"></div>
+          <figcaption>
+            <p class="cast__role">Mempelai Pria</p>
+            <p class="cast__name">Pratama Khairul Nur Baim</p>
+            <p class="cast__parents">Putra pertama dari<br>Bapak Dama &amp; Ibu Mila Narhun</p>
+          </figcaption>
+        </figure>
+        <div class="cast__amp">&amp;</div>
+        <figure class="cast__card">
+          <div class="cast__photo"><img src="assets/img/bride.jpg" alt="Betty" loading="lazy"></div>
+          <figcaption>
+            <p class="cast__role">Mempelai Wanita</p>
+            <p class="cast__name">Betty Rafia Yuri Iwa</p>
+            <p class="cast__parents">Putri kedua dari<br>Bapak Muslim &amp; Ibu Hanna Sukra</p>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- EVENTS -->
+    <section id="acara" class="section events reveal">
+      <h3 class="section__title"><span class="red">N</span> JADWAL TAYANG</h3>
+      <p class="section__sub">Dua tayangan spesial dalam satu hari. Jangan sampai kelewat.</p>
+      <div class="events__row">
+        <article class="ep ep--event">
+          <div class="ep__badge">EPISODE 1</div>
+          <div class="ep__time">08.00 – 10.00 WITA</div>
+          <h4>Akad Nikah</h4>
+          <p class="ep__date">Minggu, 14 Desember 2030</p>
+          <p class="ep__venue">Kediaman Mempelai Wanita<br>Jl. Sultan Adam Komplek Family Permai, Kota Banjarmasin, Kalimantan Selatan</p>
+          <div class="ep__actions">
+            <a class="btn btn--red" href="https://www.google.com/maps/search/?api=1&query=Jl.+Sultan+Adam+Komplek+Family+Permai+Kota+Banjarmasin+Kalimantan+Selatan" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" class="ic" aria-hidden="true"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z" fill="currentColor"/></svg>
+              LIHAT PETA
+            </a>
+            <button class="btn btn--ghost" data-ics="akad" type="button">SIMPAN KALENDER</button>
+          </div>
+        </article>
+        <article class="ep ep--event">
+          <div class="ep__badge">EPISODE FINALE</div>
+          <div class="ep__time">12.00 – 16.00 WITA</div>
+          <h4>Resepsi</h4>
+          <p class="ep__date">Minggu, 14 Desember 2030</p>
+          <p class="ep__venue">Kediaman Mempelai Wanita<br>Jl. Sultan Adam Komplek Family Permai, Kota Banjarmasin, Kalimantan Selatan</p>
+          <div class="ep__actions">
+            <a class="btn btn--red" href="https://www.google.com/maps/search/?api=1&query=Jl.+Sultan+Adam+Komplek+Family+Permai+Kota+Banjarmasin+Kalimantan+Selatan" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" class="ic" aria-hidden="true"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z" fill="currentColor"/></svg>
+              LIHAT PETA
+            </a>
+            <button class="btn btn--ghost" data-ics="resepsi" type="button">SIMPAN KALENDER</button>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- LOVE STORY -->
+    <section id="cerita" class="section story reveal">
+      <h3 class="section__title"><span class="red">N</span> CERITA KAMI</h3>
+      <p class="section__sub">Docuseries asli — semua kejadian diangkat dari kisah nyata.</p>
+      <div class="row row--scroll">
+        <article class="ep ep--story">
+          <div class="ep__thumb"><img src="assets/img/ep1.jpg" alt="Episode 1" loading="lazy"><span class="ep__num">E1</span></div>
+          <p class="ep__badge">EPISODE 1 &middot; 2021</p>
+          <h4>Pertemuan Tak Terduga</h4>
+          <p class="ep__desc">Semuanya mulai dari coffee room kantor. Dua tangan yang sama-sama mau ngambil satu gelas, dan percakapan kecil yang gak kelar-kelar. 45 menit jadi awal dari semuanya.</p>
+          <p class="ep__meta">Durasi nonton: 4 tahun &middot; Komedi Romantis</p>
+        </article>
+        <article class="ep ep--story">
+          <div class="ep__thumb"><img src="assets/img/ep2.jpg" alt="Episode 2" loading="lazy"><span class="ep__num">E2</span></div>
+          <p class="ep__badge">EPISODE 2 &middot; 2022</p>
+          <h4>Kejutan di Ulang Tahun</h4>
+          <p class="ep__desc">Tahun berikutnya, sebuah kue kecil dan lilin yang nyala di ruang gelap. Satu kalimat "aku ada di sini" yang bikin semuanya berubah jadi serius.</p>
+          <p class="ep__meta">Durasi nonton: 1 malam &middot; Drama Hangat</p>
+        </article>
+        <article class="ep ep--story">
+          <div class="ep__thumb"><img src="assets/img/ep3.jpg" alt="Episode 3" loading="lazy"><span class="ep__num">E3</span></div>
+          <p class="ep__badge">EPISODE 3 &middot; 2023</p>
+          <h4>Lamaran di Tepi Laut</h4>
+          <p class="ep__desc">Matahari tinggal sejengkal di atas laut, satu lutut di pasir, dan satu pertanyaan yang dijawab sebelum sempat ditanyain dua kali. Ya, tentu saja iya.</p>
+          <p class="ep__meta">Durasi nonton: seumur hidup &middot; Happy Ending</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- GALLERY -->
+    <section id="galeri" class="section gallery reveal">
+      <h3 class="section__title"><span class="red">N</span> KOLEKSI MEMORI</h3>
+      <p class="section__sub">Behind the scenes &amp; potongan momen yang belum tayang.</p>
+      <div class="row row--scroll gallery__row" id="galleryRow">
+        <figure class="gcard"><img src="assets/img/poster.jpg" alt="Poster utama" loading="lazy"><figcaption>Official Poster</figcaption></figure>
+        <figure class="gcard"><img src="assets/img/hero.jpg" alt="Backdrop utama" loading="lazy"><figcaption>Key Art</figcaption></figure>
+        <figure class="gcard"><img src="assets/img/g1.jpg" alt="Cincin" loading="lazy"><figcaption>The Rings</figcaption></figure>
+        <figure class="gcard"><img src="assets/img/g2.jpg" alt="Candid" loading="lazy"><figcaption>Outtake #12</figcaption></figure>
+        <figure class="gcard"><img src="assets/img/g3.jpg" alt="Dekorasi" loading="lazy"><figcaption>Set Property</figcaption></figure>
+        <figure class="gcard"><img src="assets/img/g4.jpg" alt="Sore hari" loading="lazy"><figcaption>Post-Credit Scene</figcaption></figure>
+      </div>
+    </section>
+
+    <!-- RSVP -->
+    <section id="rsvp" class="section rsvp reveal">
+      <h3 class="section__title"><span class="red">N</span> RSVP &amp; UCAPAN</h3>
+      <p class="section__sub">Konfirmasi kehadiran lo biar kami bisa siapin kursi terbaik buat tamu spesial.</p>
+      <form id="rsvpForm" class="rsvp__form" novalidate>
+        <label>
+          <span>Nama Lengkap</span>
+          <input type="text" name="nama" id="nama" placeholder="Tulis nama lo" required>
+        </label>
+        <fieldset>
+          <legend>Konfirmasi Kehadiran</legend>
+          <div class="pills">
+            <label class="pill"><input type="radio" name="kehadiran" value="Hadir" checked><span>Hadir</span></label>
+            <label class="pill"><input type="radio" name="kehadiran" value="Berusaha Hadir"><span>Berusaha Hadir</span></label>
+            <label class="pill"><input type="radio" name="kehadiran" value="Tidak Hadir"><span>Tidak Hadir</span></label>
+          </div>
+        </fieldset>
+        <label>
+          <span>Jumlah Tamu</span>
+          <select name="jumlah" id="jumlah">
+            <option value="1">1 orang</option>
+            <option value="2">2 orang</option>
+            <option value="3">3 orang</option>
+            <option value="4">4 orang</option>
+          </select>
+        </label>
+        <label>
+          <span>Ucapan &amp; Doa</span>
+          <textarea name="pesan" id="pesan" rows="4" placeholder="Tulis ucapan & doa terbaik lo buat kedua mempelai..."></textarea>
+        </label>
+        <button class="btn btn--red btn--big" type="submit" id="rsvpSubmit">
+          KIRIM KONFIRMASI
+        </button>
+        <p class="rsvp__note">Konfirmasi &amp; ucapan dikirim langsung ke email kedua mempelai via FormSubmit — tanpa perlu login.</p>
+      </form>
+      <div class="toast" id="toast" role="status" aria-live="polite"></div>
+    </section>
+
+    <!-- CLOSING -->
+    <section class="closing reveal">
+      <p class="closing__kicker">MERUPAKAN SUATU KEHORMATAN DAN KEBAHAGIAAN BAGI KAMI</p>
+      <h3 class="closing__title">SEGERA TAYANG</h3>
+      <p class="closing__text">
+        Merupakan kehormatan dan kebahagiaan bagi kami apabila Bapak/Ibu/Saudara/i berkenan hadir dan memberikan doa restu
+        kepada kedua mempelai. Atas kehadiran dan doanya, kami ucapkan terima kasih.
+      </p>
+      <p class="closing__sign">Kami yang berbahagia,</p>
+      <p class="closing__names">PRATAMA <span>&amp;</span> BETTY<br><span class="closing__fam">beserta keluarga besar kedua mempelai</span></p>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="credits">
+      <p class="credits__title">END OF CREDITS</p>
+      <div class="credits__list">
+        <p><span>Sutradara</span>Cinta</p>
+        <p><span>Produser</span>Kedua Keluarga</p>
+        <p><span>Skenario</span>Takdir</p>
+        <p><span>Musik</span>Dua Hati</p>
+        <p><span>Lokasi Syuting</span>Banjarmasin, 14.12.2030</p>
+      </div>
+      <p class="credits__copy">&copy; 2030 Pratama &amp; Betty &middot; Undangan ini dirilis tanpa batas waktu &middot; Made with love</p>
+    </footer>
+  </main>
+
+  <!-- MUSIC TOGGLE -->
+  <button id="musicToggle" class="music" type="button" aria-label="Play / pause musik" title="Musik latar">
+    <span class="bars"><i></i><i></i><i></i><i></i></span>
+    <span class="mute"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16.5 12c0-1.77-1.02-3.29-2.5-4.03v2.21l2.45 2.45c.03-.2.05-.41.05-.63zm2.5 0c0 .94-.2 1.82-.54 2.64l1.51 1.51A8.796 8.796 0 0 0 21 12c0-4.28-2.99-7.86-7-8.77v2.06c2.89.86 5 3.54 5 6.71zM4.27 3L3 4.27 7.73 9H3v6h4l5 5v-6.73l4.25 4.25c-.67.52-1.42.93-2.25 1.18v2.06a8.99 8.99 0 0 0 3.69-1.81L19.73 21 21 19.73l-9-9L4.27 3zM12 4L9.91 6.09 12 8.18V4z" fill="currentColor"/></svg></span>
+  </button>
+
+  <!-- LIGHTBOX -->
+  <div id="lightbox" class="lightbox" hidden>
+    <img src="" alt="" id="lightboxImg">
+    <p id="lightboxCap"></p>
+  </div>
+
+  <audio id="bgm" loop preload="auto" src="assets/audio/music.mp3"></audio>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
